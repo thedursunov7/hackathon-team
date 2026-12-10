@@ -1,0 +1,1 @@
+Idea: Student expense tracker that helps students manage daily spending and budgets.
