@@ -1,1 +1,2 @@
 Idea: Campus Nest — a platform that helps students find affordable housing and compatible roommates near their university.
+Users can filter housing by price and location.
