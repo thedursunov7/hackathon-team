@@ -1,1 +1,2 @@
 Idea: Online student marketplace for buying and selling textbooks and other student essentials.
+Students can exchange textbooks directly.
