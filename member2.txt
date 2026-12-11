@@ -1,0 +1,1 @@
+Idea: AI student task planner that helps students organize deadlines and study schedules.
